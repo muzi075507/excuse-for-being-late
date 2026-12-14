@@ -15,6 +15,7 @@ EXCUSES = [
     "Sorry I'm late, the elevator stopped at every floor to tell its life story and honestly it earned it.",
     "Sorry I'm late — I put my shoes on the wrong feet, walked in a circle, and arrived where I started, twice.",
     "Sorry I'm late, my plant looked thirsty, then judgmental, and we needed to talk about boundaries.",
+    "Sorry I'm late — my shower playlist had a plot twist and I had to hear how it ended.",
 ]
 
 
